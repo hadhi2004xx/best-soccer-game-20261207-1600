@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obsidian Derby — a precision soccer engine</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #090A0D;
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+  #game {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    object-fit: contain;
+    touch-action: none;
+    background: #090A0D;
+  }
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Obsidian Derby: a 5-a-side soccer match. Move with WASD or arrow keys, Shift to sprint, Space to pass, J to shoot, Tab to switch player, click to pass or move."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
